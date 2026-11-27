@@ -12,3 +12,5 @@ pub mod codegen;
 pub mod lmdb_index;
 pub mod incremental_borrow;
 pub mod diagnostics;
+pub mod lowering;
+pub mod parse_cache;

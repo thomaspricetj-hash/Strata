@@ -1,11 +1,11 @@
 # Rust Compatibility
 
-Slid is designed for easy migration from Rust.
+Strata is designed for easy migration from Rust.
 
-## 1. Transpile Slid → Rust
-`slidc --emit-rust` produces 100% valid Rust code.
+## 1. Transpile Strata → Rust
+`stratac --emit-rust` produces 100% valid Rust code.
 
-Example Slid:
+Example Strata:
 ```slid
 master mod math {
     pub fn add(a: i32, b: i32) -> i32 { a + b }
@@ -24,7 +24,7 @@ pub mod math {
 You can commit the emitted Rust to a repo, or keep Slid as source of truth and run `slidc` in CI.
 
 ## 2. Rust extensions
-Slid supports `extern mod rust` to import existing Rust crates.
+Strata supports `extern mod rust` to import existing Rust crates.
 
 ```slid
 master mod app {
@@ -41,7 +41,7 @@ The compiler preserves the extern block in the emitted Rust.
 
 ## 3. Gradual migration
 * Keep existing Rust code as `extern mod rust`
-* Rewrite modules one-by-one to Slid `master` / `delta`
+* Rewrite modules one-by-one to Strata `master` / `delta`
 * Master-Delta registry ensures old Rust modules and new Slid modules coexist
 * Index provides cross-language go-to-definition
 
@@ -54,6 +54,6 @@ members = ["slid_src"]
 name = "my_app"
 ...
 ```
-Run `slidc --emit-rust --out src/generated/` before `cargo build`. CI can validate that Slid emits valid Rust via `cargo check`.
+Run `stratac --emit-rust --out src/generated/` before `cargo build`. CI can validate that Strata emits valid Rust via `cargo check`.
 
-This gives companies a zero-risk switch: Slid is a superset for development, Rust is the deployment artifact.
+This gives companies a zero-risk switch: Strata is a superset for development, Rust is the deployment artifact.

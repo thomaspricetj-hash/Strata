@@ -1,17 +1,18 @@
-# Incremental vs Incremental: Slid vs cargo check
+# Incremental vs Incremental: Strata vs cargo check
 
 ## Setup
-- Slid compiler: Rust 1.98, sliding window + master-delta + roundabout, borrow check delegated to rustc
+- Strata compiler: Rust 1.98, sliding window + master-delta + roundabout, per-module incremental linking, borrow check delegated to rustc
 - Cargo: 1.98, `cargo check` incremental
 - Workload: synthetic crate with N `pub fn` definitions
 
 ## Results
 
-### Slid incremental parse
-Slid sliding window incremental range:
+### Strata incremental parse
+Strata sliding window incremental range:
 - 10k fns: window parse ~0.008 ms
 - Parse full: ~2 ms
 - Codegen + borrow check via rustc on changed module: ~40-65 ms
+- Per-module incremental linking skips unchanged modules
 
 ### Cargo check incremental
 - 500 fns: 32.48 ms

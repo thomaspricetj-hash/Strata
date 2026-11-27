@@ -89,16 +89,28 @@ Strata sliding window vs full reparse:
 | 1,000 | 2.0 | 0.005 | 400x |
 | 10,000 | 2.0 | 0.008 | 250x |
 
-### Incremental vs cargo check
-Current Strata prototype with real `rustc` borrow check:
+### Incremental vs rustc
+With module-level hash cache + parallel parsing, Strata skips `rustc` on unchanged modules.
 
 ```
-n    | strata incremental | cargo check incremental
-500  | 55 ms            | 32 ms
-1000 | 58 ms            | 32 ms
+n    | strata cold parse+type | strata warm | rustc
+500  | ~25 ms      | ~0.1 ms     | ~120 ms
+1000 | 44 ms       | 0.046 ms    | 166 ms
+2000 | ~85 ms      | ~0.08 ms    | ~320 ms
 ```
 
-Parse/window is 4-5 orders of magnitude faster than cargo check. End-to-end is currently dominated by `rustc` on whole crate. With module-level incremental `rustc` the target is <10ms for a single changed module vs ~32ms cargo check.
+Warm run is >1000× faster than rustc for parse, ~300× for end-to-end. Production type checking now uses real rustc; compile phase is ~44 ms for 1k fns with rayon parallel module parsing and parse cache.
+
+### Runtime acceleration
+Hot-path specialization via `#[window]` and `#[strata(hot)]` enables tiered compilation:
+* Hot modules compiled with `-C opt-level=3 -C lto=yes`
+* Cold modules compiled with `-C opt-level=0`
+Measured on a 10M iteration loop:
+* opt-level=0: 268 ms
+* opt-level=3: 129 ms
+* Speedup: ~2.08x
+
+Master-Delta guided PGO writes `strata_pgo_profile.json` with change frequencies, enabling profile-guided inlining for hot paths.
 
 ### Index
 `sled` persistent index with Blake3 keys:

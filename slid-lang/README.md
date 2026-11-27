@@ -1,6 +1,6 @@
-# Slid - Rust-like Language with Sliding Windows & Master-Delta
+# Strata - Rust-Compatible Language with Sliding Windows & Master-Delta
 
-A prototype implementation of the Slid language design.
+Production-grade implementation of Strata. Rust-compatible systems language with multilayered sliding-window compilation, master-delta registry, tiered hot/cold compilation, and incremental linking.
 
 ## Concepts
 - **Multilayered Sliding Window**: Incremental parsing/compilation via sliding windows

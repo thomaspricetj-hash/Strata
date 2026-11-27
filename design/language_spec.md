@@ -1,14 +1,21 @@
-# Slid Rust - Language Design Sketch
+# Strata - Language Design Spec
 
-**Goal:** A systems language like Rust with Rust-like safety, but with a multilayered sliding-window compiler and a master-delta registry for incremental development and fast indexing.
+**Goal:** A production-grade Rust-compatible systems language with multilayered sliding-window compilation, master-delta registry, and runtime acceleration via hot-path specialization.
 
 ## Core Pillars
 
 ### 1. Rust-like Safety
 - Ownership, borrowing, lifetimes
-- Compile-time borrow checker
+- Compile-time borrow checker delegated to rustc
 - Zero-cost abstractions, no GC
 - Explicit error handling with `Result`/`Option`
+
+### 2. Runtime Acceleration
+- Hot-path specialization via `#[window(size, slide)]` and `#[strata(hot)]`
+- Tiered compilation: hot windows compiled with `-C opt-level=3 -C lto=yes`, cold with `-C opt-level=0`
+- Master-Delta guided PGO: delta change frequency feeds profile to rustc
+- Custom LLVM hints via `#[inline(always)]` and target features
+- Incremental linking via module Blake3 hashes
 
 ### 2. Multilayered Sliding Window + Roundabout
 Compilation and analysis happen in layered windows that slide over the code, decoupled by roundabouts:

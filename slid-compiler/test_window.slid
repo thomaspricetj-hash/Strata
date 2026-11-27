@@ -1,0 +1,7 @@
+master mod test {
+    #[window(size=4096, slide=1024)]
+    pub fn foo(a: i32, b: i32) -> i32 { a + b }
+    #[strata(hot)]
+    #[window(size=1024, slide=256)]
+    pub fn bar(a: i32, b: i32) -> i32 { a * b }
+}

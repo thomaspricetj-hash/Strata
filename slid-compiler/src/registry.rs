@@ -4,11 +4,12 @@ use std::collections::HashMap;
 pub struct Registry {
     pub master: HashMap<String, HashMap<String, Function>>,
     pub deltas: Vec<String>,
+    pub delta_counts: HashMap<String, usize>,
 }
 
 impl Registry {
     pub fn new() -> Self {
-        Self { master: HashMap::new(), deltas: Vec::new() }
+        Self { master: HashMap::new(), deltas: Vec::new(), delta_counts: HashMap::new() }
     }
     
     pub fn load_master(&mut self, modules: Vec<Module>) {
@@ -29,7 +30,8 @@ impl Registry {
             for f in m.functions {
                 entry.insert(f.name.clone(), f);
             }
-            self.deltas.push(name);
+            self.deltas.push(name.clone());
+            *self.delta_counts.entry(name).or_insert(0) += 1;
         }
     }
 }

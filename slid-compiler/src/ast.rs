@@ -13,6 +13,9 @@ pub struct Function {
     pub ret: String,
     pub body: String,
     pub pub_: bool,
+    pub hot: bool,
+    pub window_size: Option<usize>,
+    pub window_slide: Option<usize>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

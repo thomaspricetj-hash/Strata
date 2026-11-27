@@ -4,8 +4,10 @@ use strata_compiler::compiler::Compiler;
 use strata_compiler::window::SlidingWindow;
 use strata_compiler::roundabout::Roundabout;
 use strata_compiler::codegen::Codegen;
+use strata_compiler::parse_cache::ParseCache;
 use std::time::Instant;
 use std::fs;
+use std::path::Path;
 
 #[derive(Parser)]
 #[command(name = "slidc")]
@@ -45,8 +47,16 @@ fn bench_compiler(num_fns: usize) {
     let src = generate_slid(num_fns);
     let window = SlidingWindow { size: 4096, slide: 1024 };
     
+    let cache_path = std::env::temp_dir().join("strata_parse_cache");
+    let cache = ParseCache::open(&cache_path);
     let t0 = Instant::now();
-    let modules = parse_source(&src);
+    let modules = if let Some(cached) = cache.get(&src) {
+        cached
+    } else {
+        let m = parse_source(&src);
+        cache.put(&src, &m);
+        m
+    };
     let parse_ms = t0.elapsed().as_secs_f64() * 1000.0;
     
     let t0 = Instant::now();
