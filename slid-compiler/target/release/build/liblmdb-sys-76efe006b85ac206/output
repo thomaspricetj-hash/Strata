@@ -1,0 +1,190 @@
+TARGET = Some("x86_64-pc-windows-msvc")
+TARGET = Some("x86_64-pc-windows-msvc")
+HOST = Some("x86_64-pc-windows-msvc")
+TARGET = Some("x86_64-pc-windows-msvc")
+TARGET = Some("x86_64-pc-windows-msvc")
+HOST = Some("x86_64-pc-windows-msvc")
+CC_x86_64-pc-windows-msvc = None
+CC_x86_64_pc_windows_msvc = None
+HOST_CC = None
+CC = None
+TARGET = Some("x86_64-pc-windows-msvc")
+HOST = Some("x86_64-pc-windows-msvc")
+CFLAGS_x86_64-pc-windows-msvc = None
+CFLAGS_x86_64_pc_windows_msvc = None
+HOST_CFLAGS = None
+CFLAGS = None
+DEBUG = Some("false")
+running: "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\cl.exe" "/nologo" "/MD" "/O2" "/W4" "/FoD:\\program language\\slid-compiler\\target\\release\\build\\liblmdb-sys-76efe006b85ac206\\out\\mdb/libraries/liblmdb/mdb.o" "/c" "mdb/libraries/liblmdb/mdb.c"
+mdb.c
+mdb/libraries/liblmdb/mdb.c(1446): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+mdb/libraries/liblmdb/mdb.c(1476): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+mdb/libraries/liblmdb/mdb.c(1769): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(1863): warning C4389: '==': signed/unsigned mismatch
+mdb/libraries/liblmdb/mdb.c(1890): warning C4389: '==': signed/unsigned mismatch
+mdb/libraries/liblmdb/mdb.c(1952): warning C4267: '+=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(1991): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(1966): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(2157): warning C4127: conditional expression is constant
+mdb/libraries/liblmdb/mdb.c(2160): warning C4127: conditional expression is constant
+mdb/libraries/liblmdb/mdb.c(2196): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(2216): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(2102): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(2376): warning C4267: '=': conversion from 'size_t' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(2376): warning C4127: conditional expression is constant
+mdb/libraries/liblmdb/mdb.c(2836): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(2837): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(3272): warning C4267: '=': conversion from 'size_t' to 'DWORD', possible loss of data
+mdb/libraries/liblmdb/mdb.c(3273): warning C4267: 'function': conversion from 'size_t' to 'DWORD', possible loss of data
+mdb/libraries/liblmdb/mdb.c(3212): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(3416): warning C4244: '=': conversion from 'unsigned int' to 'unsigned char', possible loss of data
+mdb/libraries/liblmdb/mdb.c(3422): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(3426): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(3462): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(3465): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(3480): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(3535): warning C4456: declaration of 'i' hides previous local declaration
+mdb/libraries/liblmdb/mdb.c(3357): note: see declaration of 'i'
+mdb/libraries/liblmdb/mdb.c(3787): warning C4244: '+=': conversion from '__int64' to 'off_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(3897): warning C4267: '=': conversion from 'size_t' to 'LONG', possible loss of data
+mdb/libraries/liblmdb/mdb.c(4060): warning C4996: 'GetVersion': was declared deprecated
+mdb/libraries/liblmdb/mdb.c(4224): warning C4100: 'ptr': unreferenced parameter
+mdb/libraries/liblmdb/mdb.c(4224): warning C4100: 'module': unreferenced parameter
+mdb/libraries/liblmdb/mdb.c(4441): warning C4244: 'function': conversion from 'mdb_hash_t' to 'unsigned long', possible loss of data
+mdb/libraries/liblmdb/mdb.c(4579): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+mdb/libraries/liblmdb/mdb.c(4580): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+mdb/libraries/liblmdb/mdb.c(4455): warning C4100: 'mode': unreferenced parameter
+mdb/libraries/liblmdb/mdb.c(4704): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(4716): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+mdb/libraries/liblmdb/mdb.c(4715): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+mdb/libraries/liblmdb/mdb.c(4719): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+mdb/libraries/liblmdb/mdb.c(4720): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+mdb/libraries/liblmdb/mdb.c(4737): warning C4996: 'strdup': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _strdup. See online help for details.
+mdb/libraries/liblmdb/mdb.c(5022): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(5025): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(5030): warning C4244: 'return': conversion from 'ssize_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(5056): warning C4244: 'return': conversion from 'ssize_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(5148): warning C4244: '=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(5241): warning C4456: declaration of 'x' hides previous local declaration
+mdb/libraries/liblmdb/mdb.c(5226): note: see declaration of 'x'
+mdb/libraries/liblmdb/mdb.c(5398): warning C4457: declaration of 'flags' hides function parameter
+mdb/libraries/liblmdb/mdb.c(5374): note: see declaration of 'flags'
+mdb/libraries/liblmdb/mdb.c(5490): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(5498): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(5510): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(5511): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(5852): warning C4244: '=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(5888): warning C4244: '=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6107): warning C4244: '=': conversion from 'int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6315): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6430): warning C4267: '=': conversion from 'size_t' to 'uint16_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6512): warning C4267: '=': conversion from 'size_t' to 'uint16_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6518): warning C4267: '=': conversion from 'size_t' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6574): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6583): warning C4244: '=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6590): warning C4244: '=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6648): warning C4146: unary minus operator applied to unsigned type, result still unsigned
+mdb/libraries/liblmdb/mdb.c(6656): warning C4267: '=': conversion from 'size_t' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6703): warning C4456: declaration of 'mp' hides previous local declaration
+mdb/libraries/liblmdb/mdb.c(6295): note: see declaration of 'mp'
+mdb/libraries/liblmdb/mdb.c(6759): warning C4456: declaration of 'mp' hides previous local declaration
+mdb/libraries/liblmdb/mdb.c(6295): note: see declaration of 'mp'
+mdb/libraries/liblmdb/mdb.c(6784): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6609): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6944): warning C4244: '=': conversion from 'uint32_t' to 'uint16_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(6946): warning C4244: '=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7060): warning C4267: '-=': conversion from 'size_t' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7100): warning C4267: '=': conversion from 'size_t' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7108): warning C4267: '=': conversion from 'size_t' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7109): warning C4244: '=': conversion from 'unsigned int' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7111): warning C4267: '=': conversion from 'size_t' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7113): warning C4267: '=': conversion from 'size_t' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7113): warning C4127: conditional expression is constant
+mdb/libraries/liblmdb/mdb.c(7073): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7174): warning C4267: '+=': conversion from 'size_t' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7193): warning C4244: '+=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7202): warning C4244: '+=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7236): warning C4333: '>>': right shift by too large amount, data loss
+mdb/libraries/liblmdb/mdb.c(7552): warning C4244: '-=': conversion from 'int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7558): warning C4244: '-=': conversion from 'int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7565): warning C4267: '=': conversion from 'size_t' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7638): warning C4244: '=': conversion from 'unsigned int' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7639): warning C4244: '=': conversion from 'unsigned int' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7665): warning C4244: '=': conversion from 'unsigned int' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7666): warning C4244: '=': conversion from 'unsigned int' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7688): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7858): warning C4244: '=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7945): warning C4244: '+=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7967): warning C4244: '=': conversion from 'unsigned int' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(7968): warning C4244: '=': conversion from 'unsigned int' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8425): warning C4244: '-=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8426): warning C4244: '+=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8427): warning C4244: '+=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8428): warning C4244: '-=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8442): warning C4267: '-=': conversion from 'size_t' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8450): warning C4267: '-=': conversion from 'size_t' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8451): warning C4244: '=': conversion from 'int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8458): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8460): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8472): warning C4244: '=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8607): warning C4244: '=': conversion from 'int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8626): warning C4244: 'function': conversion from 'int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8723): warning C4244: '-=': conversion from 'int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(8735): warning C4456: declaration of 'node' hides previous local declaration
+mdb/libraries/liblmdb/mdb.c(8343): note: see declaration of 'node'
+mdb/libraries/liblmdb/mdb.c(8935): warning C4457: declaration of 'pg' hides function parameter
+mdb/libraries/liblmdb/mdb.c(8884): note: see declaration of 'pg'
+mdb/libraries/liblmdb/mdb.c(8993): warning C4457: declaration of 'pg' hides function parameter
+mdb/libraries/liblmdb/mdb.c(8884): note: see declaration of 'pg'
+mdb/libraries/liblmdb/mdb.c(9027): warning C4267: '=': conversion from 'size_t' to 'unsigned short', possible loss of data
+mdb/libraries/liblmdb/mdb.c(9027): warning C4127: conditional expression is constant
+mdb/libraries/liblmdb/mdb.c(9198): warning C4267: '=': conversion from 'size_t' to 'DWORD', possible loss of data
+mdb/libraries/liblmdb/mdb.c(9234): warning C4267: '=': conversion from 'size_t' to 'DWORD', possible loss of data
+mdb/libraries/liblmdb/mdb.c(9283): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+mdb/libraries/liblmdb/mdb.c(9288): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+mdb/libraries/liblmdb/mdb.c(9582): warning C4244: '=': conversion from 'int' to 'unsigned char', possible loss of data
+mdb/libraries/liblmdb/mdb.c(9560): warning C4996: 'strdup': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _strdup. See online help for details.
+mdb/libraries/liblmdb/mdb.c(9705): warning C4244: '=': conversion from 'unsigned int' to 'indx_t', possible loss of data
+mdb/libraries/liblmdb/mdb.c(9821): warning C4100: 'env': unreferenced parameter
+mdb/libraries/liblmdb/mdb.c(9844): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\liblmdb-sys-0.2.2\mdb\libraries\liblmdb\mdb.c(1454) : warning C4172: returning address of local variable or temporary : buf
+C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\liblmdb-sys-0.2.2\mdb\libraries\liblmdb\mdb.c(8842) : warning C4701: potentially uninitialized local variable 'rc' used
+C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\liblmdb-sys-0.2.2\mdb\libraries\liblmdb\mdb.c(2163) : warning C4701: potentially uninitialized local variable 'last' used
+exit code: 0
+TARGET = Some("x86_64-pc-windows-msvc")
+TARGET = Some("x86_64-pc-windows-msvc")
+HOST = Some("x86_64-pc-windows-msvc")
+TARGET = Some("x86_64-pc-windows-msvc")
+TARGET = Some("x86_64-pc-windows-msvc")
+HOST = Some("x86_64-pc-windows-msvc")
+CC_x86_64-pc-windows-msvc = None
+CC_x86_64_pc_windows_msvc = None
+HOST_CC = None
+CC = None
+TARGET = Some("x86_64-pc-windows-msvc")
+HOST = Some("x86_64-pc-windows-msvc")
+CFLAGS_x86_64-pc-windows-msvc = None
+CFLAGS_x86_64_pc_windows_msvc = None
+HOST_CFLAGS = None
+CFLAGS = None
+DEBUG = Some("false")
+running: "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\cl.exe" "/nologo" "/MD" "/O2" "/W4" "/FoD:\\program language\\slid-compiler\\target\\release\\build\\liblmdb-sys-76efe006b85ac206\\out\\mdb/libraries/liblmdb/midl.o" "/c" "mdb/libraries/liblmdb/midl.c"
+midl.c
+mdb/libraries/liblmdb/midl.c(43): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/midl.c(145): warning C4267: '+=': conversion from 'size_t' to 'unsigned int', possible loss of data
+mdb/libraries/liblmdb/midl.c(175): warning C4267: 'function': conversion from 'size_t' to 'int', possible loss of data
+exit code: 0
+TARGET = Some("x86_64-pc-windows-msvc")
+running: "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\lib.exe" "/OUT:D:\\program language\\slid-compiler\\target\\release\\build\\liblmdb-sys-76efe006b85ac206\\out\\liblmdb.a" "/nologo" "D:\\program language\\slid-compiler\\target\\release\\build\\liblmdb-sys-76efe006b85ac206\\out\\mdb/libraries/liblmdb/mdb.o" "D:\\program language\\slid-compiler\\target\\release\\build\\liblmdb-sys-76efe006b85ac206\\out\\mdb/libraries/liblmdb/midl.o"
+exit code: 0
+TARGET = Some("x86_64-pc-windows-msvc")
+HOST = Some("x86_64-pc-windows-msvc")
+TARGET = Some("x86_64-pc-windows-msvc")
+TARGET = Some("x86_64-pc-windows-msvc")
+HOST = Some("x86_64-pc-windows-msvc")
+CC_x86_64-pc-windows-msvc = None
+CC_x86_64_pc_windows_msvc = None
+HOST_CC = None
+CC = None
+cargo:rustc-link-lib=static=lmdb
+cargo:rustc-link-search=native=D:\program language\slid-compiler\target\release\build\liblmdb-sys-76efe006b85ac206\out

@@ -1,0 +1,11 @@
+master mod math {
+    pub fn add(a: i32, b: i32) -> i32 { a + b }
+    pub fn mul(a: i32, b: i32) -> i32 { a * b }
+}
+
+// Rust interop example:
+// extern mod rust {
+//     use std::vec::Vec;
+// }
+// Slid compiler will emit Rust-compatible code:
+// pub mod math { pub fn add(a: i32, b: i32) -> i32 { a + b } }

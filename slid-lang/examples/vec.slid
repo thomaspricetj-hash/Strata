@@ -1,0 +1,3 @@
+master mod vec {
+    pub fn len(v: Vec<i32>) -> usize { v.len() }
+}

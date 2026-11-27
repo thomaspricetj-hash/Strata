@@ -1,0 +1,12 @@
+D:\program language\slid-compiler\target\release\deps\gcc-0459d9b0634b747c.d: C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\lib.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\registry.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\winapi.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\com.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\setup_config.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\windows_registry.rs
+
+D:\program language\slid-compiler\target\release\deps\libgcc-0459d9b0634b747c.rlib: C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\lib.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\registry.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\winapi.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\com.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\setup_config.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\windows_registry.rs
+
+D:\program language\slid-compiler\target\release\deps\libgcc-0459d9b0634b747c.rmeta: C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\lib.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\registry.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\winapi.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\com.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\setup_config.rs C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\windows_registry.rs
+
+C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\lib.rs:
+C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\registry.rs:
+C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\winapi.rs:
+C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\com.rs:
+C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\setup_config.rs:
+C:\Users\thoma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gcc-0.3.55\src\windows_registry.rs:
