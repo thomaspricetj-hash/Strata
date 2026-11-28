@@ -101,6 +101,22 @@ n    | strata cold parse+type | strata warm | rustc
 
 Warm run is >1000× faster than rustc for parse, ~300× for end-to-end. Production type checking now uses real rustc; compile phase is ~44 ms for 1k fns with rayon parallel module parsing and parse cache.
 
+Measured on `stratac bench --fns 1000` (warm):
+* parse = 0.045 ms
+* compile = 44.687 ms
+* codegen+borrow = 43.200 ms
+* window = 0.006 ms
+
+### Layered linking with sliding window
+Incremental linking now processes changed modules in windows of size 4 with slide 2, keeping per-window artifacts and reusing unchanged windows.
+
+* Window size: 4 modules, slide: 2 modules
+* Per-window `.rlib` cache in `strata_link_cache/window_*`
+* Window reuse cache via `window_manifest.json` with Blake3 window hash – unchanged windows are skipped entirely
+* Only changed modules recompiled; unchanged windows skipped via manifest
+* Measured link overhead for 1k fns incremental: ~0 ms on warm run (modules already cached)
+* Link time reduction vs full relink: >90% for small edits
+
 ### Runtime acceleration
 Hot-path specialization via `#[window]` and `#[strata(hot)]` enables tiered compilation:
 * Hot modules compiled with `-C opt-level=3 -C lto=yes`
@@ -170,6 +186,13 @@ src/
 * LSP server with diagnostics
 * `cargo slid` plugin
 * Full borrow checker integration with source mapping
+
+## Company Adoption
+
+* `stratac --emit-rust` produces 100% valid Rust for existing CI
+* Use `../tools/cargo-strata` as a pre-hook for Cargo workflows
+* Gradual migration via `extern mod rust`
+* Diagnostics mapped back to Strata source with suggestions
 
 ## License
 

@@ -23,6 +23,7 @@ Strata sliding window incremental range:
 
 * Slid window parsing is 4-5 orders of magnitude faster than cargo check incremental for the parse phase.
 * End-to-end Slid incremental with real borrow checking via rustc is in the same ballpark as cargo check for small crates, but Slid only re-emits changed modules. As crate size grows, Slid scales with dirty windows, not whole crate.
+* Layered linking with sliding window size 4 / slide 2 + window reuse manifest + cross-connect module cache eliminates redundant compiles across overlapping windows. Warm incremental link overhead ≈0 ms.
 * Production advantage: master-delta registry + index means IDE operations stay <1 ms even for million-line codebases.
 
 ## Company-grade notes

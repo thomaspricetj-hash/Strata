@@ -56,4 +56,6 @@ name = "my_app"
 ```
 Run `stratac --emit-rust --out src/generated/` before `cargo build`. CI can validate that Strata emits valid Rust via `cargo check`.
 
+Layered linking with sliding window size 4 / slide 2 + window reuse manifest + cross-connect module cache ensures that `stratac` only re-emits changed modules, so Cargo's incremental compilation sees minimal churn.
+
 This gives companies a zero-risk switch: Strata is a superset for development, Rust is the deployment artifact.

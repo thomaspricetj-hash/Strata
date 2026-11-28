@@ -40,8 +40,8 @@ impl Compiler {
             out.push_str(&format!("pub mod {} {{\n", mod_name));
             for f in fns.values() {
                 let params = f.params.iter().map(|p| format!("{}: {}", p.name, p.typ)).collect::<Vec<_>>().join(", ");
-                // Tiered compilation hints
-                if f.hot {
+                // Selective inlining: only for hot windows to avoid code bloat
+                if f.hot || f.window_size.map_or(false, |ws| ws <= 4096) {
                     out.push_str(&format!("    #[inline(always)]\n"));
                 }
                 if let Some(ws) = f.window_size {

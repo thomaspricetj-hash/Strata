@@ -52,3 +52,30 @@ pub fn explain_borrow_error(msg: &str) -> String {
         "Fix the borrow conflict by adjusting lifetimes or cloning data.".to_string()
     }
 }
+
+pub fn map_rustc_error(line: &str) -> Option<Diagnostic> {
+    // Very small parser for rustc error format: file:line:col: error: message
+    let parts: Vec<&str> = line.splitn(4, ':').collect();
+    if parts.len() < 4 { return None; }
+    let file = parts[0].trim().to_string();
+    let line_num = parts[1].trim().parse::<usize>().unwrap_or(0);
+    let col = parts[2].trim().parse::<usize>().unwrap_or(0);
+    let rest = parts[3];
+    if !rest.contains("error") { return None; }
+    let msg = rest.trim().to_string();
+    let suggestion = if msg.contains("borrow") {
+        Some(explain_borrow_error(&msg))
+    } else if msg.contains("undefined") {
+        Some("Check the name spelling and imports. Ensure the symbol is defined in a master module or extern rust.".to_string())
+    } else {
+        None
+    };
+    Some(Diagnostic {
+        kind: DiagnosticKind::TypeError,
+        message: msg,
+        file,
+        line: line_num,
+        col,
+        suggestion,
+    })
+}

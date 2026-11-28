@@ -16,6 +16,7 @@
 - Master-Delta guided PGO: delta change frequency feeds profile to rustc
 - Custom LLVM hints via `#[inline(always)]` and target features
 - Incremental linking via module Blake3 hashes
+- Layered linking with sliding window size 4 / slide 2, window reuse manifest and cross-connect module cache for artifact reuse across overlapping windows
 
 ### 2. Multilayered Sliding Window + Roundabout
 Compilation and analysis happen in layered windows that slide over the code, decoupled by roundabouts:

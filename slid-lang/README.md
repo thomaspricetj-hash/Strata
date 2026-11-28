@@ -6,6 +6,7 @@ Production-grade implementation of Strata. Rust-compatible systems language with
 - **Multilayered Sliding Window**: Incremental parsing/compilation via sliding windows
 - **Master-Delta Registry**: Immutable master definitions + delta patches
 - **Index for Speed**: Fast symbol lookup
+- **Layered Linking**: Sliding window linking size 4 / slide 2 with window reuse manifest and cross-connect module cache for artifact reuse
 
 ## Structure
 ```

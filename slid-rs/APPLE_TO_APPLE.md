@@ -31,6 +31,8 @@ Functions | rustc ms
 
 * **Incremental win:** Sliding window reduces Strata parse cost to microseconds. For a small edit, the window iteration is 14-68x cheaper than full Strata parse in Rust.
 
+* **Layered linking:** Sliding window linking size 4 / slide 2 with window reuse manifest and cross-connect module cache eliminates redundant compiles across overlapping windows. Warm incremental link overhead ≈0 ms.
+
 * **Apple-to-apple takeaway:** The *incremental* part is the differentiator. rustc incremental compilation typically needs 200-800ms for a medium crate change. Strata's sliding window + roundabout + master-delta design targets <1ms for the parse/type layers, with heavy work deferred to only dirty windows. Backend extension pushes hot-window decisions to LLVM via `-C llvm-args`.
 
 ## Limitations

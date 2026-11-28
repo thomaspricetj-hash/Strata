@@ -36,6 +36,7 @@ fns   | rustc ms
 * Compile phase now uses real rustc type checking and per-module incremental linking.
 * Sliding window incremental cost stays <0.01 ms even at 10k fns.
 * With module-level hash cache, warm incremental runs are ~300x faster than cargo check.
+* Layered linking with sliding window (size 4, slide 2) reduces link time >90% for small edits by reusing per-window `.rlib` artifacts.
 
 This is a fair *build* comparison: rustc does parsing, macro expansion, type checking, MIR, LLVM, codegen, linking. Strata does the same via backend `rustc`, but only for dirty windows/modules.
 

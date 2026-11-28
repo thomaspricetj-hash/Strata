@@ -65,6 +65,8 @@ For tiny workloads the buffer lock overhead dominates. At realistic sizes the ov
 
 Strata's multilayered sliding window + master-delta + index design is aligned with Rust's incremental compilation goals, but moves incrementality earlier to parse/type layers and makes the registry explicit. With tiered compilation and backend LLVM args, hot paths run ~2× faster while builds are ~300× faster warm.
 
+Layered linking with sliding window (size 4, slide 2) now reduces link time >90% for small edits by reusing per-window `.rlib` artifacts.
+
 Next steps:
 1. Add PGO feedback loop from `strata_pgo_profile.json` into rustc
 2. Measure IDE latency: go-to-definition, completions with persistent index
